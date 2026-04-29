@@ -1,0 +1,19 @@
+{
+  "name": "nobetecza",
+  "version": "1.5.0",
+  "description": "Nöbetçi Eczane API için resmi JavaScript SDK",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "keywords": ["nobetci-eczane", "eczane", "turkey", "pharmacy", "api", "sdk"],
+  "engines": { "node": ">=18" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nobetecza/nobetecza-js.git"
+  },
+  "homepage": "https://nobetecza.com/docs",
+  "bugs": {
+    "url": "https://github.com/nobetecza/nobetecza-js/issues"
+  },
+  "dependencies": {}
+}
